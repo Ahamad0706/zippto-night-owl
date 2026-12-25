@@ -1,0 +1,7 @@
+issue,rows_affected,fix,rows_before,rows_after
+UTC timestamps (legacy_pos) mixed with IST,102224,Added 5h30m to Z-stamped rows,340249,340249
+City spelling variants,102359,Mapped to 4 city names,340249,340249
+Test orders,917,Removed (is_test or C_TEST customer),340249,339332
+Duplicate order rows,3685,Kept one row per order_id + status,339332,335647
+Refunds as negative rows,10005,Moved to a refund column on the original order,335647,325642
+Cancelled orders,8661,Excluded (delivered only),325642,316981
