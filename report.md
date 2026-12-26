@@ -222,6 +222,7 @@ Night orders per user by week (novelty check):
 
 ## M7 AI judgment
 
-- AI (Claude) wrote the first version of the cleaning, SQL, experiment analysis, dashboard and this report.
-- How I checked it: TODO
-- One place it was wrong: TODO
+- AI (Claude) helped me write the first version of the cleaning code, SQL, experiment analysis and dashboard. I reviewed the outputs, set up the GitHub repo and Streamlit deployment myself, and checked the numbers against the question definitions.
+-- How I checked it: I compared the dashboard numbers with the SQL answers for night orders since launch (margin per order about -24.4, repeat rate 85.7%, on-time 80.3%) and they matched. I also checked that the row counts in data_quality.csv reconcile from 340,249 raw rows to 316,981 delivered orders.
+- One place it was wrong: the dashboard's first view mixes all 16 weeks together, so the headline numbers (margin per order 84.0, repeat rate 93.2%) did not match the "since launch" definitions in the question sheet. The numbers match only after filtering to night orders in the launch weeks.
+- A judgment call to be aware of: the AI deducted refunds inside the 22% margin on goods. If the full refunded amount is lost instead, night margin is about -34 rather than -24, so the conclusion stays the same.
